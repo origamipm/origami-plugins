@@ -1,0 +1,11 @@
+{
+  "name": "origami-signals",
+  "description": "Extract product signals from GitHub issues and discussions. Fetches raw inputs, clusters them into prioritized signals, and writes codebase-aware analysis.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Origami",
+    "url": "https://github.com/origamipm"
+  },
+  "homepage": "https://github.com/origamipm/origami-plugins",
+  "repository": "https://github.com/origamipm/origami-plugins"
+}
